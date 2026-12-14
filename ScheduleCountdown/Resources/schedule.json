@@ -28,6 +28,30 @@
       "start" : "2026-11-23"
     },
     {
+      "end" : "2026-12-15",
+      "note" : "Finals Week",
+      "scheduleID" : "finals-review",
+      "start" : "2026-12-14"
+    },
+    {
+      "end" : "2026-12-16",
+      "note" : "Finals: 1st & 2nd",
+      "scheduleID" : "finals-1-2",
+      "start" : "2026-12-16"
+    },
+    {
+      "end" : "2026-12-17",
+      "note" : "Finals: 3rd & 4th",
+      "scheduleID" : "finals-3-4",
+      "start" : "2026-12-17"
+    },
+    {
+      "end" : "2026-12-18",
+      "note" : "Finals: 5th, 6th & 7th",
+      "scheduleID" : "finals-5-6-7",
+      "start" : "2026-12-18"
+    },
+    {
       "end" : "2027-01-01",
       "note" : "Winter Break",
       "start" : "2026-12-21"
@@ -430,8 +454,377 @@
       ],
       "id" : "psat",
       "name" : "PSAT"
+    },
+    {
+      "bells" : [
+        {
+          "name" : "Release to 1st",
+          "time" : "07:09"
+        }
+      ],
+      "blocks" : [
+        {
+          "end" : "08:08",
+          "name" : "1st",
+          "start" : "07:15"
+        },
+        {
+          "end" : "09:07",
+          "name" : "2nd",
+          "start" : "08:14"
+        },
+        {
+          "end" : "10:06",
+          "name" : "3rd",
+          "start" : "09:13"
+        },
+        {
+          "end" : "11:05",
+          "name" : "4th",
+          "start" : "10:12"
+        },
+        {
+          "dismiss" : "11:30",
+          "end" : "11:35",
+          "groups" : [
+            "A"
+          ],
+          "name" : "A Lunch",
+          "start" : "11:05"
+        },
+        {
+          "end" : "12:35",
+          "groups" : [
+            "A"
+          ],
+          "name" : "5th",
+          "start" : "11:35"
+        },
+        {
+          "end" : "11:35",
+          "groups" : [
+            "B"
+          ],
+          "name" : "5th",
+          "start" : "11:11"
+        },
+        {
+          "dismiss" : "12:00",
+          "end" : "12:05",
+          "groups" : [
+            "B"
+          ],
+          "name" : "B Lunch",
+          "start" : "11:35"
+        },
+        {
+          "end" : "12:35",
+          "groups" : [
+            "B"
+          ],
+          "name" : "5th",
+          "start" : "12:05"
+        },
+        {
+          "end" : "12:05",
+          "groups" : [
+            "C"
+          ],
+          "name" : "5th",
+          "start" : "11:11"
+        },
+        {
+          "dismiss" : "12:35",
+          "end" : "12:35",
+          "groups" : [
+            "C"
+          ],
+          "name" : "C Lunch",
+          "start" : "12:05"
+        },
+        {
+          "end" : "13:35",
+          "name" : "6th",
+          "start" : "12:41"
+        },
+        {
+          "end" : "14:35",
+          "name" : "7th",
+          "start" : "13:41"
+        }
+      ],
+      "id" : "finals-review",
+      "name" : "Finals Week"
+    },
+    {
+      "bells" : [
+        {
+          "name" : "Release to 1st",
+          "time" : "07:09"
+        }
+      ],
+      "blocks" : [
+        {
+          "end" : "09:12",
+          "name" : "1st Exam",
+          "start" : "07:15"
+        },
+        {
+          "end" : "11:15",
+          "name" : "2nd Exam",
+          "start" : "09:18"
+        },
+        {
+          "dismiss" : "11:40",
+          "end" : "11:45",
+          "groups" : [
+            "A"
+          ],
+          "name" : "A Lunch",
+          "start" : "11:15"
+        },
+        {
+          "end" : "12:45",
+          "groups" : [
+            "A"
+          ],
+          "name" : "5th",
+          "start" : "11:45"
+        },
+        {
+          "end" : "11:45",
+          "groups" : [
+            "B"
+          ],
+          "name" : "5th",
+          "start" : "11:21"
+        },
+        {
+          "dismiss" : "12:10",
+          "end" : "12:15",
+          "groups" : [
+            "B"
+          ],
+          "name" : "B Lunch",
+          "start" : "11:45"
+        },
+        {
+          "end" : "12:45",
+          "groups" : [
+            "B"
+          ],
+          "name" : "5th",
+          "start" : "12:15"
+        },
+        {
+          "end" : "12:15",
+          "groups" : [
+            "C"
+          ],
+          "name" : "5th",
+          "start" : "11:21"
+        },
+        {
+          "dismiss" : "12:45",
+          "end" : "12:45",
+          "groups" : [
+            "C"
+          ],
+          "name" : "C Lunch",
+          "start" : "12:15"
+        },
+        {
+          "end" : "13:40",
+          "name" : "3rd",
+          "start" : "12:51"
+        },
+        {
+          "end" : "14:35",
+          "name" : "4th",
+          "start" : "13:46"
+        }
+      ],
+      "id" : "finals-1-2",
+      "name" : "Finals: 1st & 2nd"
+    },
+    {
+      "bells" : [
+        {
+          "name" : "Release to 1st",
+          "time" : "07:09"
+        }
+      ],
+      "blocks" : [
+        {
+          "end" : "09:12",
+          "name" : "3rd Exam",
+          "start" : "07:15"
+        },
+        {
+          "end" : "11:15",
+          "name" : "4th Exam",
+          "start" : "09:18"
+        },
+        {
+          "dismiss" : "11:40",
+          "end" : "11:45",
+          "groups" : [
+            "A"
+          ],
+          "name" : "A Lunch",
+          "start" : "11:15"
+        },
+        {
+          "end" : "12:45",
+          "groups" : [
+            "A"
+          ],
+          "name" : "5th",
+          "start" : "11:45"
+        },
+        {
+          "end" : "11:45",
+          "groups" : [
+            "B"
+          ],
+          "name" : "5th",
+          "start" : "11:21"
+        },
+        {
+          "dismiss" : "12:10",
+          "end" : "12:15",
+          "groups" : [
+            "B"
+          ],
+          "name" : "B Lunch",
+          "start" : "11:45"
+        },
+        {
+          "end" : "12:45",
+          "groups" : [
+            "B"
+          ],
+          "name" : "5th",
+          "start" : "12:15"
+        },
+        {
+          "end" : "12:15",
+          "groups" : [
+            "C"
+          ],
+          "name" : "5th",
+          "start" : "11:21"
+        },
+        {
+          "dismiss" : "12:45",
+          "end" : "12:45",
+          "groups" : [
+            "C"
+          ],
+          "name" : "C Lunch",
+          "start" : "12:15"
+        },
+        {
+          "end" : "13:40",
+          "name" : "6th",
+          "start" : "12:51"
+        },
+        {
+          "end" : "14:35",
+          "name" : "7th",
+          "start" : "13:46"
+        }
+      ],
+      "id" : "finals-3-4",
+      "name" : "Finals: 3rd & 4th"
+    },
+    {
+      "bells" : [
+        {
+          "name" : "Release to 1st",
+          "time" : "07:09"
+        }
+      ],
+      "blocks" : [
+        {
+          "end" : "09:06",
+          "name" : "5th Exam",
+          "start" : "07:15"
+        },
+        {
+          "end" : "11:03",
+          "name" : "6th Exam",
+          "start" : "09:12"
+        },
+        {
+          "dismiss" : "11:28",
+          "end" : "11:33",
+          "groups" : [
+            "A"
+          ],
+          "name" : "A Lunch",
+          "start" : "11:03"
+        },
+        {
+          "end" : "12:33",
+          "groups" : [
+            "A"
+          ],
+          "name" : "Advisory",
+          "start" : "11:33"
+        },
+        {
+          "end" : "11:33",
+          "groups" : [
+            "B"
+          ],
+          "name" : "Advisory",
+          "start" : "11:09"
+        },
+        {
+          "dismiss" : "11:58",
+          "end" : "12:03",
+          "groups" : [
+            "B"
+          ],
+          "name" : "B Lunch",
+          "start" : "11:33"
+        },
+        {
+          "end" : "12:33",
+          "groups" : [
+            "B"
+          ],
+          "name" : "Advisory",
+          "start" : "12:03"
+        },
+        {
+          "end" : "12:03",
+          "groups" : [
+            "C"
+          ],
+          "name" : "Advisory",
+          "start" : "11:09"
+        },
+        {
+          "dismiss" : "12:33",
+          "end" : "12:33",
+          "groups" : [
+            "C"
+          ],
+          "name" : "C Lunch",
+          "start" : "12:03"
+        },
+        {
+          "end" : "14:35",
+          "name" : "7th Exam",
+          "start" : "12:39"
+        }
+      ],
+      "id" : "finals-5-6-7",
+      "name" : "Finals: 5th, 6th & 7th"
     }
   ],
-  "updatedAt" : "2026-10-18T19:00:00Z",
+  "updatedAt" : "2026-12-14T03:00:00Z",
   "version" : 1
 }
