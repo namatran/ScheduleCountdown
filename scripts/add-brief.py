@@ -26,7 +26,7 @@ CLONE = Path(os.environ.get("SC_BRIEF_CLONE", "~/.cache/schedulecountdown-brief"
 REPO = "namatran/ScheduleCountdown"
 
 BASE = "https://kleinisd.edurooms.com/newsletters/klein-high-school/newsletters/"
-LINK = re.compile(re.escape(BASE) + r"brief-community-week-(\d+)-(\d+)")
+LINK = re.compile(re.escape(BASE) + r"brief-community-week-(\d+)(?:-\d+)?")
 
 
 def run(*cmd, cwd=None, capture=True):
@@ -89,7 +89,7 @@ def main():
     sync_clone()
     briefs = CLONE / "web" / "briefs.txt"
     text = briefs.read_text()
-    if re.search(rf"brief-community-week-{week}-", text):
+    if re.search(rf"brief-community-week-{week}(?!\d)", text):
         print(f"Week {week} is already in briefs.txt.")
         return
     if not page_is_brief(url):
