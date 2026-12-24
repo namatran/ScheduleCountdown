@@ -55,6 +55,36 @@
       "end" : "2027-01-05",
       "note" : "Winter Break",
       "start" : "2026-12-21"
+    },
+    {
+      "end" : "2027-01-18",
+      "note" : "MLK Day",
+      "start" : "2027-01-18"
+    },
+    {
+      "end" : "2027-02-12",
+      "note" : "Mid-Winter Break",
+      "start" : "2027-02-08"
+    },
+    {
+      "end" : "2027-02-15",
+      "note" : "Presidents Day",
+      "start" : "2027-02-15"
+    },
+    {
+      "end" : "2027-03-19",
+      "note" : "Spring Break",
+      "start" : "2027-03-15"
+    },
+    {
+      "end" : "2027-03-26",
+      "note" : "No School",
+      "start" : "2027-03-26"
+    },
+    {
+      "end" : "2027-04-16",
+      "note" : "No School",
+      "start" : "2027-04-16"
     }
   ],
   "defaultScheduleID" : "normal",
@@ -825,6 +855,6 @@
       "name" : "Finals: 5th, 6th & 7th"
     }
   ],
-  "updatedAt" : "2026-12-24T03:48:54Z",
+  "updatedAt" : "2026-12-24T03:52:17Z",
   "version" : 1
 }
